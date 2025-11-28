@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سبد خرید</title>
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+
+<body class="cart-page">
+    <div class="header-buttons">
+        <div class="right-buttons">
+            <a href="index.html" class="menu-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 4H21V6H3V4ZM3 11H21V13H3V11ZM3 18H21V20H3V18Z"></path>
+                </svg>
+            </a>
+        </div>
+        <div class="header-title">سبد خرید شما</div>
+        <div class="left-buttons">
+            <a href="product.html" title="بازگشت">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M7.82843 10.8284L12 6.65685L16.1716 10.8284C16.5621 11.2189 17.1953 11.2189 17.5858 10.8284C17.9763 10.4379 17.9763 9.80474 17.5858 9.41421L12 3.82843L6.41421 9.41421C6.02369 9.80474 6.02369 10.4379 6.41421 10.8284C6.80474 11.2189 7.43789 11.2189 7.82843 10.8284ZM7.82843 13.1716L12 17.3431L16.1716 13.1716C16.5621 12.7811 17.1953 12.7811 17.5858 13.1716C17.9763 13.5621 17.9763 14.1953 17.5858 14.5858L12 20.1716L6.41421 14.5858C6.02369 14.1953 6.02369 13.5621 6.41421 13.1716C6.80474 12.7811 7.43789 12.7811 7.82843 13.1716Z">
+                    </path>
+                </svg>
+            </a>
+        </div>
+    </div>
+
+    <main class="cart-container">
+
+
+        <div class="cart-content">
+            <div class="cart-items" id="cartItems">
+                <!-- آیتم‌های سبد خرید در اینجا قرار می‌گیرند -->
+            </div>
+
+            <div class="cart-summary">
+                <h2>خلاصه سفارش</h2>
+                <div class="summary-item">
+                    <span>قیمت کل:</span>
+                    <span id="totalPrice">۰ تومان</span>
+                </div>
+                <div class="summary-item">
+                    <span>تعداد محصولات:</span>
+                    <span id="itemCount">۰</span>
+                </div>
+                <div class="summary-item">
+                    <span>هزینه ارسال:</span>
+                    <span id="shippingCost">رایگان</span>
+                </div>
+                <hr>
+                <div class="summary-item total">
+                    <span>مبلغ قابل پرداخت:</span>
+                    <span id="finalPrice">۰ تومان</span>
+                </div>
+                <button class="checkout-btn">تکمیل خرید</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <h3>فروشگاه زیبایی ارگانیک</h3>
+        <p>محصولات ۱۰۰٪ طبیعی و گیاهی با بالاترین کیفیت</p>
+        <p>ارسال سریع و رایگان برای سفارش‌های بالای ۵۰۰ هزار تومان</p>
+        <p>پشتیبانی ۲۴ ساعته: ۰۹۱۲۱۲۳۴۵۶۷</p>
+        <p style="margin-top:30px;opacity:.7;font-size:.9rem">© ۱۴۰۴ فروشگاه زیبایی ارگانیک — تمامی حقوق محفوظ است</p>
+    </footer>
+
+    <script src="js/cart.js"></script>
+</body>
+
+</html>
